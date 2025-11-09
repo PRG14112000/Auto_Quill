@@ -1,0 +1,45 @@
+{% extends 'App/layout.html' %}
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static '/App/index.css'%}">
+{% endblock %}
+
+{% block body %}
+<div class="home-container">
+		<!-- <div class="search-container">
+				<form action="/" method="POST">
+						{% csrf_token %}
+				<input type="text" placeholder="Enter the text">
+				<input type="submit" value="Submit">
+				</form>
+		</div> -->
+		<!-- <div class="note-container">
+				<p class="note-container-heading">MEETING NOTES</p>
+				{% for note in Notes%}
+				<div class="meeting-notes">
+						<div>{{note.title}} </div>
+						<div></div>
+						<a href="/note/{{note.id}}">Notes</a>
+				</div>
+				{% endfor %}
+
+		</div> -->
+		<div class="container">
+			<p class="note-container-heading">MEETING NOTES</p>
+    		<div class="row">
+        		{% for note in Notes %}
+				{% csrf_token %}
+        		<div class="col-12 col-md-6 col-lg-4 mt-5">
+                		<div class="card box-shadow ">
+                    		<div class="card-header"><a class="anchornote" id="ac" href="/note/{{note.id}}">{{note.title}}</a></div>
+                    		<div class="card-body">{{note.notes | slice:"0:100"}}</div>    
+                    		<div class="card-footer mt-auto "><a href="{% url 'delete-note' note.id %}">
+                        		<i class="fa fa-trash fa-2x" id="fafafa"></i></a>
+                    		</div>
+                		</div>
+				
+        	</div>
+			{% endfor %}
+
+</div>
+{% endblock %}

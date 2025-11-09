@@ -1,0 +1,19 @@
+{% extends 'App/layout.html' %}
+{% block css %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'App/notes.css' %}" media="all">
+{% endblock %}
+{% block body %}
+<div class="note-container">
+		<h1>Summary</h1>
+		<p>{{Note.summary}}</p>
+		<h1>Note</h1>
+		<p>{{Note.notes}}</p>
+
+</div>
+{% endblock %}
+
+
+
+
+

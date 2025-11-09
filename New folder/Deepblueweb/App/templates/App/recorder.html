@@ -1,0 +1,23 @@
+{% extends 'App/layout.html' %}
+{% block css %}
+{% load static %}
+		<link rel="stylesheet" href="{% static '/App/recorder.css'%}">
+{% endblock %}
+{% block body %}
+  <div class="wrapper">
+
+    <h1>Recorder</h1>
+    <div id="controls">
+  	 <button id="recordButton">Record</button>
+  	 <button id="pauseButton" disabled>Pause</button>
+  	 <button id="stopButton" disabled>Stop</button>
+    </div>
+    <div id="formats">Format: start recording to see sample rate</div>
+  	<p><strong>Recordings:</strong></p>
+  	<ol id="recordingsList"></ol>
+    <!-- inserting these scripts at the end to be able to use all the elements in the DOM -->
+	<script src="{% static 'App/recorder.js' %}"></script>
+	<script src="{% static 'App/app.js' %}"></script>
+    
+  </div>
+{% endblock %}

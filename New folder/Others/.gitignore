@@ -1,0 +1,5 @@
+*/node_modules/
+*.pyc
+Deepblueweb/App/migrations/*
+Deepblueweb/setup.sh
+Deepblueweb/db.sqlite3

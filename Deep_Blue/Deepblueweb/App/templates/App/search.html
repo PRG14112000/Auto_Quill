@@ -1,0 +1,27 @@
+{% extends 'App/layout.html' %}
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static '/App/index.css'%}">
+{% endblock %}
+
+{% block body %}
+<div class="home-container">
+
+		<div class="container">
+			<p class="note-container-heading">Search Results : </p>
+    		<div class="row">
+        		{% for note in Notes %}
+        		<div class="col-12 col-md-6 col-lg-4 mt-5">
+                		<div class="card box-shadow ">
+                    		<div class="card-header"><a href="/note/{{note.id}}">{{note.title}}</a></div>
+                    		<div class="card-body"></div>    
+                    		<div class="card-footer mt-auto "><a href="#">
+                        		<i class="fa fa-trash fa-2x"></i></a>
+                    		</div>
+                		</div>
+        	</div>
+        	{% endfor %}
+        </div>
+
+</div>
+{% endblock %}

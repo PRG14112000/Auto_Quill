@@ -1,0 +1,52 @@
+*{
+		margin:0;
+		padding:0;
+		box-sizing:border-box;
+		font-family:'Poppins',sans-serif;
+}
+
+input[type=submit]:hover{
+		cursor:pointer;
+}
+body{
+		background-image: url("Notes10.jpg");
+		background-size: contain;
+		/* background-color:#0C0F1D; */
+		min-height:100vh;
+}
+
+nav{
+		width: 100%;
+    	background-color: black;
+    	position: sticky;
+    	padding: 0.5rem;
+    	margin: -21px 2px;
+}
+.nav-container{
+		display:flex;
+		justify-content:space-between;
+
+}
+.nav-title{
+		color:white;
+		font-size:28px;
+		font-weight:bold;
+}
+.nav-logo-span{
+		color:#FFC94B;
+}
+.nav-links{
+		display:flex;
+		gap:2rem;
+		padding-right:1rem;
+		font-size:20px;
+		justify-content:space-between;
+}
+
+.nav-links > a {
+		text-decoration:none;
+		color:white;
+}
+.nav-links > a:hover{
+		color:#FFC94B;
+}

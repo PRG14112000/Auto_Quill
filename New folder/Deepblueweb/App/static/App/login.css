@@ -1,0 +1,115 @@
+/* .login-container{
+		position:absolute;
+		top:57%;
+		left:50%;
+		transform:translate(-50%,-50%);
+		background-color:#343746;
+		margin:auto;
+		padding:0rem;
+		border-radius:5px;
+}
+.login-container > form  > *{
+		display:block;
+		margin:1rem;
+}
+.login-container >form> label{
+		color:#FFC94B;
+		
+}
+.login-container >form > input [type=text]{
+		color:white;
+}
+.login-container > form > input:focus{
+		color:#FFC94B;
+}
+
+.login-container > h1{
+		color:#FFC94B;
+		text-align:center;
+}
+.login-container> form > input {
+		color:white;
+		outline:none;
+		border:1px solid #FFC94B;
+		padding:0.5rem;
+		background-color:#343746;
+}
+.login-container> form > input[type=submit]{
+		color:#0C0F1D;
+		font-size:18px;
+		font-family:'Poppins',sans-serif;
+		font-weight:500;
+		border-radius:5px;
+		padding:0.5rem 1rem 0.5rem 1rem;
+		outline:none;
+		border:none;
+		background-color:#FFC94B;
+}
+
+.login-container> form > input[type=submit]:hover{
+		color:#FFC94B;
+		background-color:#0C0F1D;
+		border:1px solid #FFC94B;
+} */
+body,
+		html {
+			margin: 0;
+			padding: 0;
+			height: 100%;
+			background: #fcfcf7 !important;
+		}
+		.user_card {
+			width: 350px;
+			margin-top: 102px;
+			margin-bottom: auto;
+			background: white;
+			position: relative;
+			display: flex;
+			justify-content: center;
+			flex-direction: column;
+			padding: 10px;
+			box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			-webkit-box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			-moz-box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			border-radius: 5px;
+
+		}
+
+		.form_container {
+			margin-top: 20px;
+		}
+
+		#form-title{
+			color: #476418;
+		}
+		.login_btn {
+			width: 100%;
+			background: #476418 !important;
+			color: white !important;
+		}
+		.login_btn:hover {
+			background: #b4d11e !important;
+		}
+		.login_btn:focus {
+			box-shadow: none !important;
+			outline: 0px !important;
+			
+		}
+		.login_container {
+			padding: 0 2rem;
+		}
+		.input-group-text {
+			background: #476418 !important;
+			color: white !important;
+			border: 0 !important;
+			border-radius: 0.25rem 0 0 0.25rem !important;
+			font-size: 1.7rem !important;
+		}
+		.input_user,
+		.input_pass:focus {
+			box-shadow: none !important;
+			outline: 0px !important;
+		}
+		.fa, .fab, .fal, .far, .fas {
+			line-height: 2rem;
+		}

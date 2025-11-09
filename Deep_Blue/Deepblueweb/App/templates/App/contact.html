@@ -1,0 +1,44 @@
+{% extends 'App/layout.html' %}
+{% block css %}
+{% load static %}
+{% endblock %}
+{% block body %}
+
+    <div class="contactwrap">
+        <div class="contact-in">
+            <div class="contact-in-about">
+                <h1>Contact Info</h1>
+                <h2><i class="fas fa-phone-square-alt"></i>Phone</li>
+                </h2>
+                <p>123-456-7891</p>
+                <h2><i class="fas fa-envelope"></i>Email</h2>
+                <p>Cabalance123@gmail.com</p>
+                <h2><i class="fas fa-map-marker-alt"></i>Address</h2>
+                <p>Jagmohannagar, Bhubaneswar, Odisha 721301</p>
+                <ul class="faceinstgogtwi">
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-google"></i></a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                </ul>
+            </div>
+            <div class="contact-in-feed">
+                <h1>Send a message</h1>
+                <form>
+                    <input type="text" placeholder="Full Name" class="contact-in-input">
+                    <input type="text" placeholder="Email" class="contact-in-input">
+                    <input type="text" placeholder="Subject" class="contact-in-input">
+                    <textarea placeholder="Message" class="contact-in-textarea"></textarea>
+                    <div class="buttons">
+                        <button type="submit" class="btncon">Submit</button>
+                    </div> 
+                </form>
+            </div>
+            <div class="contact-in-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3743.2159706381003!2d85.79804201406209!3d20.249875919287724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a19a7a3b9692fff%3A0x87cd0a356bbc39ce!2sITER%2C%20Siksha%20&#39;O&#39;%20Anusandhan!5e0!3m2!1sen!2sin!4v1643774345835!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+{% endblock %}

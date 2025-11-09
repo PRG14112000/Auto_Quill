@@ -1,0 +1,18 @@
+{% extends 'App/layout.html' %}
+{% block css %}
+{% load static %}
+		<link rel="stylesheet" href="{% static 'App/about.css' %}">
+{% endblock %}
+{% block body %}
+<div class="about-container">
+		<div class="about-text">
+				<h1 class="about-heading">About us</h1>
+				<p class="about-paragraph">
+				Lorem modi quasi itaque repudiandae totam. Eius tenetur et natus corrupti iusto Nihil sunt voluptate omnis ipsam commodi? Suscipit iste atque praesentium assumenda quaerat? Quam odio alias cum ratione nesciunt
+				</p>
+		</div>
+		<div class="about-img-container">
+				<img src="{% static 'App/aboutimg.jpg' %}" alt="">
+		</div>
+</div>
+{% endblock %}

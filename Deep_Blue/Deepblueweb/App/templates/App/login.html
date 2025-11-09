@@ -1,0 +1,93 @@
+{% extends 'App/layout.html' %}
+{% block css %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'App/login.css' %}">
+{% endblock %}
+{% block body %}
+<!-- {% if Login%}
+
+<div class="login-container">
+		<h1>Login</h1>
+		<form action="/login/" method="POST">
+		{%  csrf_token %}
+		<label for="username">Username</label>
+		<input type="text" id="username-field" name="username"><br><br>
+		<label for="password">Password</label>
+		<input type="password" id="password-field" name="password"><br><br>
+		<input type="submit" value="LOGIN">
+		</form>
+
+</div>
+{% else %}
+<div class="login-container">
+		<h1>Register</h1>
+		<form action="/register/" method="POST">
+		{%  csrf_token %}
+		<label for="username">Username</label>
+		<input type="text" id="username-field" name="username"><br>
+		<label for="username">Email</label>
+		<input type="text" id="email-field" name="email"><br>
+		<label for="password">Password</label>
+		<input type="password" id="password-field" name="password"><br>
+		<input type="submit" value="REGISTER">
+		</form>
+
+</div>
+{% endif %} -->
+
+
+
+
+
+
+<div class="hero">
+	<div class="form-box">
+		<div class="button-box">
+			<div id="btn"></div>
+			<button type="button" class="toggle-btn" onclick="login()">Log In</button>
+			<button type="button" class="toggle-btn" onclick="register()">Register</button>
+		</div>
+		
+		{% if login%}
+		<form id="login" class="input-group"  action="/login/"  method="POST" >
+			{%  csrf_token %}
+			<input type="text"  class="input-field" name="username" placeholder="User Id" required>
+			<input type="text" class="input-field" name="password" placeholder="Enter Password" required>
+			
+			<button type="submit" class="submit-btn">Log in</button>
+			<button type="submit" class="submit-btn" name="newcand" onclick="register()">I am new here</button>
+		</form>
+		{% else %}
+		<form id="register" class="input-group" action="/register/" method="POST" formnovalidate>
+			{%  csrf_token %}
+			<input type="text" class="input-field" name="username" placeholder="User Id" required>
+			<input type="email" class="input-field" name="email" placeholder="Email Id" required>
+			<input type="text" class="input-field" name="password" placeholder="Enter Password" required>
+			<input type="checkbox" class="check-box"><span>I agree to the Terms and Conditions</span>
+			<button type="submit" class="submit-btn" name="regi" onclick="login()">Register</button>
+		</form>
+		{% endif %}
+	</div>
+</div>
+<script>
+	var x = document.getElementById("login");
+	var y = document.getElementById("register");
+	var z = document.getElementById("btn");
+	var a = document.getElementById("regi");
+	var b = document.getElementById("newcand");
+	var c = document.getElementById("toggle-btn");
+
+	function login(){
+		x.style.left = "50px";
+		y.style.left = "450px";
+		z.style.left = "0";
+		c.style.innerText = "white";
+	}
+	function register(){
+		x.style.left = "-400px";
+		y.style.left = "50px";
+		z.style.left = "110px";
+		c.style.color = "white";
+	}
+</script>
+{% endblock %}   

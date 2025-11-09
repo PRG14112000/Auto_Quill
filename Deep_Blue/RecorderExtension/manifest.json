@@ -1,0 +1,25 @@
+{
+    "name": "Recoder",
+    "version": "0.0.1",
+    "manifest_version": 2,
+    "browser_action": {
+        "default_popup": "popup.html",
+        "default_icon": "logo2.png"
+    },
+"content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*","https://*.meet.com/*"],
+      "match_origin_as_fallback": true,
+      "js": ["script.js"]
+    }
+  ],
+    "icons": {
+        "128": "logo2.png"
+    },
+    "permissions": [
+        "activeTab",
+        "background",
+        "desktopCapture",
+        "unlimitedStorage"
+    ]
+}
